@@ -1,0 +1,11 @@
+model my_student {
+  id          Int      @id @default(autoincrement())
+  firstName   String
+  lastName    String
+  email       String   @unique
+  gender      String?
+  enrolledAt  DateTime @default(now())
+  isActive    Boolean  @default(true)
+
+  @@map("my_student") // table name in DB stays the same
+}

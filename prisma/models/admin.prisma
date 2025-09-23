@@ -1,0 +1,8 @@
+model my_admin {
+      firstName String
+      lastName  String
+      email     String  @unique
+      gender    String?
+
+      @@map("my_admin")
+}
